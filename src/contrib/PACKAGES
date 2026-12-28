@@ -47,7 +47,7 @@ Depends: hyperSpec, methods, R (>= 4.2)
 Imports: hySpc.testthat, Matrix
 Suggests: knitr, covr, rmarkdown, testthat (>= 3.0.0)
 License: MIT + file LICENSE
-MD5sum: 99f038e7d8a5cff26c432b7b2071a234
+MD5sum: 0158e43a38690672459b33b8ede25f6f
 NeedsCompilation: yes
 
 Package: hySpc.read.ENVI
